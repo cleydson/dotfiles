@@ -1,0 +1,28 @@
+[user]
+	# Set your own: git config --global user.email "you@example.com"
+	# Set your own: git config --global user.name "Your Name"
+[push]
+	autoSetupRemote = true
+[core]
+	editor = nvim
+[filter "lfs"]
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+	clean = git-lfs clean -- %f
+[credential]
+	UseHttpPath = true
+[credential "https://github.com"]
+	helper = 
+	helper = !/opt/homebrew/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/opt/homebrew/bin/gh auth git-credential
+[column]
+	ui = auto
+[branch]
+	sort = -committerdate
+[fetch]
+	prune = true
+[alias]
+	switcha = "!f() { git branch --all | grep -v HEAD | grep -v main | sed \"s/remotes\\/origin\\///\" | sed \"s/^\\*\\s*//\" | fzf |\nxargs -I % git switch %; }; f"

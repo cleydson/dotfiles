@@ -1,0 +1,84 @@
+# Based on https://github.com/jonlinkens/dotfiles/tree/main
+
+# ==========================================
+# SHELL INTEGRATION & TERMINAL BEHAVIOR
+# ==========================================
+
+shell-integration = zsh
+shell-integration-features = cursor, sudo, title, ssh-env, ssh-terminfo
+term = xterm-ghostty
+desktop-notifications = true
+
+# ==========================================
+# APPEARANCE & THEMING
+# ==========================================
+
+theme = light:Rose Pine Dawn,dark:Rose Pine
+font-size = 14
+background-opacity = 0.9
+background-blur = true
+unfocused-split-opacity = 1
+
+# ==========================================
+# WINDOW & UI SETTINGS
+# ==========================================
+
+window-padding-x = 18
+window-padding-y = 16
+title = " "
+
+# ==========================================
+# INPUT & BEHAVIOR
+# ==========================================
+
+mouse-hide-while-typing = true
+
+# ==========================================
+# MACOS SPECIFIC SETTINGS
+# ==========================================
+
+macos-option-as-alt = true
+macos-icon = retro
+macos-non-native-fullscreen = true
+auto-update = check
+bell-features = attention, title
+
+# ==========================================
+# KEYBINDINGS - TMUX INTEGRATION
+# ==========================================
+
+keybind = super+t=unbind
+keybind = super+n=unbind
+
+# Window switching (Cmd + 1-9)
+keybind = super+digit1=text:\x021
+keybind = super+digit2=text:\x022
+keybind = super+digit3=text:\x023
+keybind = super+digit4=text:\x024
+keybind = super+digit5=text:\x025
+keybind = super+digit6=text:\x026
+keybind = super+digit7=text:\x027
+keybind = super+digit8=text:\x028
+keybind = super+digit9=text:\x029
+
+# Window management
+keybind = super+keyT=text:\x02c
+keybind = super+keyW=text:\x02x
+
+# Session management
+keybind = super+keyO=text:\x02s
+keybind = super+keyL=text:\x02L
+
+# Pane splitting
+keybind = super+keyN=text:\x02\"
+keybind = super+shift+keyN=text:\x02%
+keybind = super+keyZ=text:\x02z
+
+# Pane navigation
+keybind = super+left=text:\x02\x1b[D
+keybind = super+right=text:\x02\x1b[C
+keybind = super+up=text:\x02\x1b[A
+keybind = super+down=text:\x02\x1b[B
+
+# Clear terminal
+keybind = super+keyK=text:\x0c
